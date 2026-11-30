@@ -1,5 +1,7 @@
 # Constrained noisy networks
 
+The code and data for the Physica D manuscript **When a noisy network just fits: Thermal onset of rigidity under geometric confinement** are in [physica_d/](physica_d/). See the [reproduction instructions](physica_d/README.md).
+
 Code and numerical results for **“When hard constraints meet: effective resistance and stationary disagreement in noisy networks”**, by Junkee Jeon and Yeoneung Kim.
 
 The scripts investigate a network of linearly coupled diffusions confined to individual intervals. They include exact two-node calculations, stationary samplers, a Gibbs check for an incompatible cycle, and simulations of reflected dynamics.
