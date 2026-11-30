@@ -1,4 +1,4 @@
-"""Finite-domain quadrature for the Physica D revision.
+"""Finite-domain quadrature for the confined spring network.
 
 Run from any directory. The paths of the three-node network are numbered 1--2--3
 in the paper. All reported energies have been multiplied by 2 / epsilon**2.

@@ -1,6 +1,6 @@
 # Constrained noisy networks
 
-The code and data for the Physica D manuscript **When a noisy network just fits: Thermal onset of rigidity under geometric confinement** are in [physica_d/](physica_d/). See the [reproduction instructions](physica_d/README.md).
+The code and data for **When a noisy network just fits: Thermal onset of rigidity under geometric confinement** are in [reproducibility/](reproducibility/). See the [reproduction instructions](reproducibility/README.md).
 
 Code and numerical results for **“When hard constraints meet: effective resistance and stationary disagreement in noisy networks”**, by Junkee Jeon and Yeoneung Kim.
 
