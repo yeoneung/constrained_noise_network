@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the authors and the specific revision of this software used in your work."
+title: "Entropic wall forces and elastic energy distribution in confined spring networks"
+type: software
+version: "1.1.0"
+authors:
+  - family-names: Jeon
+    given-names: Junkee
+    orcid: "https://orcid.org/0000-0002-1091-9745"
+  - family-names: Kim
+    given-names: Yeoneung
+    orcid: "https://orcid.org/0000-0001-6293-3939"
+repository-code: "https://github.com/yeoneung/constrained_noise_network"
+keywords:
+  - statistical physics
+  - spring networks
+  - effective resistance
+  - geometric confinement

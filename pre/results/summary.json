@@ -1,0 +1,86 @@
+{
+  "activation_max_errors": [
+    {
+      "epsilon": 0.12,
+      "energy_mean": 0.570699720121894,
+      "position_mean": 0.01892889469142256,
+      "position_variance": 0.04815593153857578,
+      "energy_cdf": 0.041671264234003025
+    },
+    {
+      "epsilon": 0.06,
+      "energy_mean": 0.058930434528694065,
+      "position_mean": 0.005438246272547631,
+      "position_variance": 0.013653343879431956,
+      "energy_cdf": 0.005630453225290766
+    },
+    {
+      "epsilon": 0.03,
+      "energy_mean": 0.011942575583004711,
+      "position_mean": 0.001415919540578514,
+      "position_variance": 0.0035388635145783276,
+      "energy_cdf": 0.0014484993951990877
+    },
+    {
+      "epsilon": 0.015,
+      "energy_mean": 0.0030166140529184204,
+      "position_mean": 0.00035776198191195263,
+      "position_variance": 0.0008930703184504285,
+      "energy_cdf": 0.0003648058316152447
+    },
+    {
+      "epsilon": 0.0075,
+      "energy_mean": 0.0007561248040675039,
+      "position_mean": 8.968132936149065e-05,
+      "position_variance": 0.0002237983566066859,
+      "energy_cdf": 9.136796312170237e-05
+    }
+  ],
+  "activation_quadrature_order_difference": 2.1316282072803006e-14,
+  "coupled_neutral_mixture_max_error": 3.8413716652030416e-13,
+  "multicontact": [
+    {
+      "epsilon": 0.5,
+      "raw_correction_eigenvalues": [
+        -0.7788352425832075,
+        1.4790201383272679
+      ],
+      "centered_correction_eigenvalues": [
+        -0.7788352425832075,
+        -0.6364328320803934
+      ],
+      "edge_contrast_mean": 1.028458305039067,
+      "leaf_pair_mean_square": 0.44232951483358507
+    },
+    {
+      "epsilon": 0.25,
+      "raw_correction_eigenvalues": [
+        -0.7074099824783344,
+        1.7065130089174847
+      ],
+      "centered_correction_eigenvalues": [
+        -0.7074099824783344,
+        -0.5819585038493686
+      ],
+      "edge_contrast_mean": 1.0696895607527572,
+      "leaf_pair_mean_square": 0.5851800350433312
+    },
+    {
+      "epsilon": 0.125,
+      "raw_correction_eigenvalues": [
+        -0.7071067811865634,
+        1.7071067811865248
+      ],
+      "centered_correction_eigenvalues": [
+        -0.7071067811865634,
+        -0.5817111984492311
+      ],
+      "edge_contrast_mean": 1.0697705313841273,
+      "leaf_pair_mean_square": 0.5857864376268731
+    }
+  ],
+  "multicontact_limit_raw_eigenvalues": [
+    -0.7071067811865475,
+    1.7071067811865475
+  ]
+}
